@@ -2,7 +2,7 @@
   
 ## macOS
 
-0. [Download](https://github.com/Contextualist/mcim/releases/latest/download/mcim-x86_64-apple-darwin.zip) and extract the program.
+0. Download ([for a pre-2021 / Intel mac](https://github.com/Contextualist/mcim/releases/latest/download/mcim-x86_64-apple-darwin.zip) or [for a since-2021 / Apple silicon mac](https://github.com/Contextualist/mcim/releases/latest/download/mcim-aarch64-apple-darwin.zip)) and extract the program.
 1. <kbd>⌘</kbd> + <kbd>Space</kbd> to open Spotlight. Type to search `terminal` and <kbd>Enter</kbd> to open a terminal window.
 2. Type `cd ` ("c d space"), then drag the program and drop into the terminal window. Delete the part after the last slash. e.g. If your program is `/Users/name/Downloads/mcim`, then you should ends up with `cd /Users/name/Downloads/`. Press <kbd>Enter</kbd> and now you are at where the program is located.
 3. Type `./mcim 2.2 0 128 10000` and <kbd>Enter</kbd> to run. After a few seconds you have a CSV file at the same location as the program that contains the energy and magnetization results. Check [README](https://github.com/Contextualist/mcim) for interpretaion of parameters.
